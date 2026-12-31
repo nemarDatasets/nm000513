@@ -1,3 +1,7 @@
+1.0.3 2026-12-31
+  - SEEG channels.tsv high_cutoff n/a (was 30) and ieeg.json filter note: the 30 Hz low-pass is present in the scalp EEG channels only.
+  - README and two receipts (code/receipts/2026-10-22_seeg-no-30hz-lowpass.md and .py): the measurement behind this change.
+
 1.0.2 2026-10-30
 
   - Document the spike count difference
